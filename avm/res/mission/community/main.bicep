@@ -130,7 +130,7 @@ resource avmTelemetry 'Microsoft.Resources/deployments@2025-04-01' = if (enableT
   }
 }
 
-resource community 'Microsoft.Mission/communities@2026-03-01-preview' = {
+resource community 'Microsoft.Mission/communities@2026-04-01' = {
   name: name
   location: location
   tags: tags
