@@ -5,4 +5,5 @@ last-moduleIndex.json
 generated-moduleIndex.json
 .DS_Store
 .idea
+.reserved-test-subscriptions.json
 **/AzureBackupGeoCodeMappings.json
